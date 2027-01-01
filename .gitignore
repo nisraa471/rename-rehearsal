@@ -1,0 +1,8 @@
+# Undo journals written by the module
+.rename-rehearsal-*.json
+
+# Editor and OS noise
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
